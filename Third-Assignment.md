@@ -55,3 +55,5 @@ The fourth query is meant to determine the Students from the united states only 
 ## International Students <br>
 
 The fifth query is meant to determine the international Students only  , this querty include the ID number , the first and last name , The gender , major and minor  and the country 
+
+![PIC 11](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%2011.png)
