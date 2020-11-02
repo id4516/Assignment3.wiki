@@ -22,6 +22,12 @@ This screenshot of the second database that shows the Student ID , First name , 
 
 # Queries : <br>
 
-## 5 Queries made for this database <br>
+Definition of a query : A query is a question expressed in a formal way, for this database we had 5 queries.
+
+## GPA Average Query : 
+
+The first query is meant to determine the Grade per average of 50 students , as we can see in the screenshot the query asked to select the Average GPA  AS GPA Average from the Database we made earlier in the name of Student GPA
+
+![PIC3](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic3.png)
 
 
