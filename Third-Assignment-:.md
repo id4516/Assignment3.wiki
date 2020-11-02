@@ -22,19 +22,25 @@ This screenshot of the second database that shows the Student ID , First name , 
 
 # Queries : <br>
 
-Definition of a query : A query is a question expressed in a formal way, for this database we had 5 queries.
+Definition of a query : A query is a question expressed in a formal way, for this database we had 5 queries <br>
 
-## GPA Average Query : 
+## GPA Average Query <br>
 
-The first query is meant to determine the Grade per average of 50 students , as we can see in the screenshot the query asked to select the Average GPA  AS GPA Average from the Database we made earlier in the name of Student GPA and as we can see in the second screenshot the Average GPA was 2,8222
+The first query is meant to determine the Grade per average of 50 students , as we can see in the screenshot the query asked to select the Average GPA  AS GPA Average from the Database we made earlier in the name of Student GPA and as we can see in the second screenshot the Average GPA was 2,8222 <br>
 
 ![PIC3](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic3.png)
 ![PIC4](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic4.png)
 
 ## Passing students  <br>
 
-The second query is meant to determine the student who passed with a GPA over 2.0 , it also include the ID number , the first and last name , The gendert and the GPA 
+The second query is meant to determine the student who passed with a GPA over 2.0 , it also include the ID number , the first and last name , The gender and the GPA <br>
 
 ![PIC 5](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic5.png) 
 ![Pic 6](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/PIC%206.png)
 
+## Failling Students <br>
+
+The Third query is meant to determine the student who Failled with a GPA less than 2.0 , it also include the ID number , the first and last name , The gender and the GPA <br>
+
+![pic 7](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/PIC%207.png)
+![pic 8](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/PIC%208.png)
