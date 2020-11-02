@@ -58,3 +58,15 @@ The fifth query is meant to determine the international Students only  , this qu
 
 ![PIC 11](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%2011.png)
 ![pic 12](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%2012.png)
+
+## Methodology <br>
+I researched how to write queries and to connect them to a database using Mysql , Learning new  advanced queries and connecting them to different database.
+
+## Results <br>
+Found a way to write Queries using Ms-acces and MySQL , Learned more diffucult Queries and combined them together to get one query.
+
+## Conclusion <br> 
+i conclude that Ms access is used as a database to stock information and that Queries are made to retrieve Data from the Database made in MS access in our case , it's a  computer language close  to english that database  can understand and make it work.
+
+## Future work <br>
+My future work will be to knnow more devoloped and advanced queries and put them in work with bigger databases.
