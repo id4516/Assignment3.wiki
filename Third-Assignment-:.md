@@ -9,7 +9,7 @@ I will create a Database using Microsoft Access and Advanced Mysql queries that 
 
 ## Student GPA Database <br>
 
-![GPA](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/XX.png)
-
 This pictures show the First name , last name and the Grade per Average of 50 students 
+
+![GPA](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/XX.png)
 
