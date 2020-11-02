@@ -44,3 +44,14 @@ The Third query is meant to determine the student who Failled with a GPA less th
 
 ![pic 7](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/PIC%207.png)
 ![pic 8](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/PIC%208.png)
+
+## American students <br>
+
+The fourth query is meant to determine the Students from the united states only  , this querty include the ID number , the first and last name , The gender , major and minor and the country
+
+![pic 9](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%2010.png)
+![pic 10](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%209.png)
+
+## International Students <br>
+
+The fifth query is meant to determine the international Students only  , this querty include the ID number , the first and last name , The gender , major and minor  and the country 
