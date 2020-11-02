@@ -9,7 +9,13 @@ I will create a Database using Microsoft Access and Advanced Mysql queries that 
 
 ## Student GPA Database <br>
 
-This pictures show the First name , last name and the Grade per Average of 50 students 
+This Screenshot of the database shows the Student ID , the First name , last name and the Grade per Average of 50 students 
 
 ![GPA](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/XX.png)
+
+## Student Informations <br>
+
+This screenshot of the second database that shows the Student ID , First name , Last name , Country , Email , DOB ,  Gender ,  Major , Minor. of 50 Students.
+
+![pic 2](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic2.png)
 
