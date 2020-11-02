@@ -26,8 +26,15 @@ Definition of a query : A query is a question expressed in a formal way, for thi
 
 ## GPA Average Query : 
 
-The first query is meant to determine the Grade per average of 50 students , as we can see in the screenshot the query asked to select the Average GPA  AS GPA Average from the Database we made earlier in the name of Student GPA
+The first query is meant to determine the Grade per average of 50 students , as we can see in the screenshot the query asked to select the Average GPA  AS GPA Average from the Database we made earlier in the name of Student GPA and as we can see in the second screenshot the Average GPA was 2,8222
 
 ![PIC3](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic3.png)
+![PIC4](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic4.png)
 
+## Passing students  <br>
+
+The second query is meant to determine the student who passed with a GPA over 2.0 , it also include the ID number , the first and last name , The gendert and the GPA 
+
+![PIC 5](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic5.png) 
+![Pic 6](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/PIC%206.png)
 
