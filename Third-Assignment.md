@@ -61,6 +61,12 @@ The fifth query is meant to determine the international Students only  , this qu
 ![PIC 11](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%2011.png)
 ![pic 12](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic%2012.png)
 
+## Full information List and  a printable list : 
+Those lists are full information list as a database format and printable format
+
+![Full info list](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic14.png)
+![Printable list](https://github.com/id4516/Assignment3/blob/master/Assignment%233/Documentation/pic13.png)
+
 ## Methodology <br>
 I researched how to write queries and to connect them to a database using Mysql , Learning new  advanced queries and connecting them to different database. <br>
 
